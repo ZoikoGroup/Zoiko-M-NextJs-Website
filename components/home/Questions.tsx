@@ -62,10 +62,10 @@ export default function Questions() {
                       aria-expanded={expanded}
                       aria-controls={`answer-${i}`}
                       onClick={() => setOpen(expanded ? -1 : i)}
-                      className="group flex w-full items-center justify-between gap-6 py-4 text-left text-lg font-semibold transition-colors duration-200 hover:text-teal"
+                      className="group flex w-full items-center justify-between gap-6 py-4 text-left text-lg font-semibold transition-colors duration-200 hover:text-coral-deep"
                     >
                       {question}
-                      <span className="grid size-10.5 shrink-0 place-items-center rounded-full bg-[#e2f5ef] text-teal transition-colors duration-300 group-hover:bg-teal group-hover:text-mint">
+                      <span className="grid size-10.5 shrink-0 place-items-center rounded-full bg-blush text-coral-deep transition-colors duration-300 group-hover:bg-coral group-hover:text-navy">
                         <ChevronDown aria-hidden className={`size-5 transition-transform duration-400 ease-swift ${expanded ? "-rotate-180" : ""}`} />
                       </span>
                     </button>

@@ -18,7 +18,7 @@ export default function ChangeCountry() {
       <Dropdown
         chevron={false}
         label={<span className="link-redraw">Change country</span>}
-        triggerClassName="py-1.5 font-semibold text-teal"
+        triggerClassName="py-1.5 font-semibold text-coral-deep"
         panelClassName="top-full left-0 pt-1"
       >
         <CountryOptions />

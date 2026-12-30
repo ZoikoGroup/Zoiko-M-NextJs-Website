@@ -54,7 +54,7 @@ export default function WhoRuns() {
               <dl className="mt-5 grid gap-x-8 gap-y-5 sm:grid-cols-2">
                 {suppliers.map(({ group, names }) => (
                   <div key={group} className="border-t border-white/25 pt-4">
-                    <dt className="font-semibold text-mint">{group}</dt>
+                    <dt className="font-semibold text-coral">{group}</dt>
                     <dd className="mt-1 leading-relaxed">{names}</dd>
                   </div>
                 ))}
@@ -71,7 +71,7 @@ export default function WhoRuns() {
                 <Icon
                   aria-hidden
                   strokeWidth={1.6}
-                  className="mt-6 size-7.5 text-teal transition-transform duration-500 ease-swift group-hover:scale-110 group-hover:-rotate-8"
+                  className="mt-6 size-7.5 text-coral-deep transition-transform duration-500 ease-swift group-hover:scale-110 group-hover:-rotate-8"
                 />
                 <h3 className="mt-4 font-sans text-[1.35rem] font-semibold tracking-tight">{title}</h3>
                 <p className="mt-2 leading-relaxed text-navy/80">{text}</p>

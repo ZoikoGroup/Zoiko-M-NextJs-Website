@@ -5,14 +5,14 @@ import PlannedBadge from "@/components/ui/PlannedBadge";
 import type { MegaColumn, MegaItem, MegaMenu } from "@/lib/megaMenu";
 
 export const tileClass =
-  "grid size-10 shrink-0 place-items-center rounded-[10px] bg-[#e1f5ef] text-teal transition duration-300 ease-swift group-hover/item:scale-105 group-hover/item:bg-teal group-hover/item:text-mint";
+  "grid size-10 shrink-0 place-items-center rounded-[10px] bg-blush text-coral-deep transition duration-300 ease-swift group-hover/item:scale-105 group-hover/item:bg-coral group-hover/item:text-navy";
 
 function ItemText({ label, description, planned, href }: MegaItem) {
   return (
     <span className="min-w-0">
       <span
         className={`flex flex-wrap items-center gap-x-2 gap-y-0.5 text-[0.9375rem] leading-snug ${
-          href ? "font-semibold transition-colors duration-200 group-hover/item:text-teal" : "font-medium text-navy/70"
+          href ? "font-semibold transition-colors duration-200 group-hover/item:text-coral-deep" : "font-medium text-navy/70"
         }`}
       >
         {label}
@@ -72,7 +72,7 @@ export function MegaOverview({ overview, before }: { overview: MegaMenu["overvie
   return (
     <div className="flex min-h-13 items-center gap-4 border-b border-navy/12 pb-3">
       {before}
-      <Link href={href} prefetch={false} className="group/overview flex items-center gap-2.5 font-heading text-xl font-bold text-teal">
+      <Link href={href} prefetch={false} className="group/overview flex items-center gap-2.5 font-heading text-xl font-bold text-coral-deep">
         <Icon aria-hidden className="size-5.5" strokeWidth={1.9} />
         {label}
         <ArrowRight aria-hidden className="ml-1 size-4.5 transition-transform duration-300 ease-swift group-hover/overview:translate-x-1.5" />
@@ -98,10 +98,10 @@ export function MegaFeature({ feature }: { feature: MegaMenu["feature"] }) {
         height={380}
         className="size-full object-cover transition-transform duration-1000 ease-swift group-hover/feature:scale-105"
       />
-      <span className="absolute inset-x-3 bottom-3 rounded-2xl bg-navy/95 px-4.5 py-4 text-white">
+      <span className="absolute inset-x-3 bottom-3 rounded-2xl bg-navy px-4.5 py-4 text-white">
         <span className="block font-heading text-lg leading-snug font-bold">{title}</span>
         <span className="mt-1 block text-sm leading-snug text-white/85">{text}</span>
-        <span className="mt-2.5 flex items-center gap-2 text-[0.95rem] font-semibold text-mint">
+        <span className="mt-2.5 flex items-center gap-2 text-[0.95rem] font-semibold text-coral">
           {link.label}
           <ArrowRight aria-hidden className="size-4 transition-transform duration-300 ease-swift group-hover/feature:translate-x-1.5" />
         </span>

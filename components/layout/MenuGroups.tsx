@@ -10,7 +10,7 @@ export default function MenuGroups({ groups }: { groups: NavGroup[] }) {
       {groups.map(({ title, icon: Icon, planned, links }) => (
         <div key={title} className="w-72">
           <p className="flex items-center gap-3 px-3 pt-2 pb-3 font-heading text-lg font-bold">
-            <span className="grid size-9 place-items-center rounded-[10px] bg-teal text-mint">
+            <span className="grid size-9 place-items-center rounded-[10px] bg-navy text-coral">
               <Icon aria-hidden className="size-5" strokeWidth={1.8} />
             </span>
             {title}
@@ -26,7 +26,7 @@ export default function MenuGroups({ groups }: { groups: NavGroup[] }) {
                 <Link
                   href={item.href}
                   prefetch={false}
-                  className="group/item flex items-center gap-2 rounded-xl px-3 py-2.5 text-[0.95rem] transition-colors duration-200 hover:bg-teal/8 hover:text-teal"
+                  className="group/item flex items-center gap-2 rounded-xl px-3 py-2.5 text-[0.95rem] transition-colors duration-200 hover:bg-coral/8 hover:text-coral-deep"
                 >
                   {item.label}
                   {item.planned && <PlannedBadge tone="soft" />}

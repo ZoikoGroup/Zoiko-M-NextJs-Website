@@ -158,7 +158,7 @@ export default function MembershipDial() {
                             ? "scale-112 text-navy"
                             : available
                               ? "bg-white text-navy hover:scale-108"
-                              : "bg-[#1d3650] text-white hover:scale-108 hover:bg-tile"
+                              : "bg-panel text-white hover:scale-108 hover:bg-tile"
                         }`}
                       >
                         <Icon aria-hidden className="dial-icon size-[34%]" strokeWidth={1.7} />
@@ -188,7 +188,7 @@ export default function MembershipDial() {
                 type="button"
                 aria-label={paused ? "Start turning the dial" : "Stop turning the dial"}
                 onClick={() => setPaused(!paused)}
-                className="dial-toggle absolute right-0 bottom-0 grid size-11 place-items-center rounded-full border border-white/40 transition-colors duration-200 hover:border-mint hover:text-mint focus-visible:rounded-full"
+                className="dial-toggle absolute right-0 bottom-0 grid size-11 place-items-center rounded-full border border-white/40 transition-colors duration-200 hover:border-coral hover:text-coral focus-visible:rounded-full"
               >
                 {paused ? <Play aria-hidden className="size-4.5" /> : <Pause aria-hidden className="size-4.5" />}
               </button>

@@ -40,7 +40,7 @@ export default function SocialLinks() {
           <a
             href={href}
             aria-label={`Zoiko M on ${name}`}
-            className="group grid size-11 place-items-center rounded-xl bg-tile transition duration-300 ease-swift hover:-translate-y-1 hover:bg-mint hover:text-navy hover:shadow-lg hover:shadow-mint/20"
+            className="group grid size-11 place-items-center rounded-xl bg-tile transition duration-300 ease-swift hover:-translate-y-1 hover:bg-coral hover:text-navy hover:shadow-lg hover:shadow-coral/20"
           >
             <svg
               aria-hidden

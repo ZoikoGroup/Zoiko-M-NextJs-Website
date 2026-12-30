@@ -19,7 +19,7 @@ const planned = [
   "Healthcare and pharmacy",
 ].map(find);
 
-type Card = { benefit: Benefit; photo: string; tone: "navy" | "mint" | "white" | "teal"; points?: string[] };
+type Card = { benefit: Benefit; photo: string; tone: "navy" | "tint" | "white" | "coral"; points?: string[] };
 
 const cards: Card[] = [
   {
@@ -32,21 +32,21 @@ const cards: Card[] = [
       "One line on your monthly statement",
     ],
   },
-  { benefit: find("International connectivity"), photo: "/home/benefit-international-connectivity.webp", tone: "mint" },
+  { benefit: find("International connectivity"), photo: "/home/benefit-international-connectivity.webp", tone: "tint" },
   { benefit: find("Entertainment and media"), photo: "/home/benefit-entertainment.webp", tone: "white" },
   {
     benefit: find("Shopping and consumer products"),
     photo: "/home/benefit-shopping.webp",
-    tone: "teal",
+    tone: "coral",
     points: ["Offers from outside partner stores", "The store named on every offer", "The limit and end date on the offer itself"],
   },
 ];
 
 const tones = {
-  navy: { card: "on-dark bg-navy text-white", icon: "text-mint", link: "text-white" },
-  teal: { card: "on-dark bg-teal text-white", icon: "text-mint", link: "text-white" },
-  mint: { card: "bg-[#bff0e4]", icon: "text-teal", link: "text-teal" },
-  white: { card: "bg-white ring-1 ring-inset ring-navy/15", icon: "text-teal", link: "text-teal" },
+  navy: { card: "on-dark bg-navy text-white", icon: "text-coral", link: "text-white" },
+  coral: { card: "on-coral bg-coral text-navy", icon: "text-navy", link: "text-navy" },
+  tint: { card: "bg-blush-deep", icon: "text-coral-deep", link: "text-coral-deep" },
+  white: { card: "bg-white ring-1 ring-inset ring-navy/15", icon: "text-coral-deep", link: "text-coral-deep" },
 };
 
 function BenefitCard({ benefit, photo, tone, points }: Card) {
@@ -79,12 +79,12 @@ function BenefitCard({ benefit, photo, tone, points }: Card) {
           />
         </div>
         <h3 className="mt-3 font-sans text-[1.35rem] leading-snug font-semibold tracking-tight">{name}</h3>
-        <p className="mt-1.5 opacity-85">{description}</p>
-        <p className="mt-3 text-sm opacity-85">Proposed supplier: {supplier}</p>
+        <p className="mt-1.5">{description}</p>
+        <p className="mt-3 text-sm">Proposed supplier: {supplier}</p>
         {points && (
-          <ul className="mt-6 mb-8 space-y-3 border-t border-white/20 pt-6 text-[0.95rem] leading-relaxed">
+          <ul className="mt-6 mb-8 space-y-3 border-t border-current/25 pt-6 text-[0.95rem] leading-relaxed">
             {points.map((point, i) => (
-              <CheckItem key={point} index={i} tickClassName="text-mint">
+              <CheckItem key={point} index={i} tickClassName={style.icon}>
                 {point}
               </CheckItem>
             ))}
@@ -125,7 +125,7 @@ export default function Benefits() {
           <ul className="mt-4 grid gap-x-6 gap-y-2 sm:grid-cols-2 lg:grid-cols-4">
             {planned.map(({ name, href }) => (
               <li key={name}>
-                <TextLink href={href} className="font-normal! text-navy hover:text-teal">
+                <TextLink href={href} className="font-normal! text-navy hover:text-coral-deep">
                   {name}
                 </TextLink>
               </li>

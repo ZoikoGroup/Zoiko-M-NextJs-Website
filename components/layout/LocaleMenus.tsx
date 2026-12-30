@@ -17,10 +17,10 @@ function Options({ title, options, value, onSelect }: OptionsProps) {
           data-close
           aria-pressed={option === value}
           onClick={() => onSelect(option)}
-          className="flex w-full items-center justify-between gap-6 rounded-xl px-3 py-2.5 text-left text-[0.95rem] whitespace-nowrap transition-colors duration-200 hover:bg-teal/8 hover:text-teal aria-pressed:font-semibold"
+          className="flex w-full items-center justify-between gap-6 rounded-xl px-3 py-2.5 text-left text-[0.95rem] whitespace-nowrap transition-colors duration-200 hover:bg-coral/8 hover:text-coral-deep aria-pressed:font-semibold"
         >
           {option}
-          {option === value && <Check aria-hidden className="size-4 text-teal" />}
+          {option === value && <Check aria-hidden className="size-4 text-coral-deep" />}
         </button>
       ))}
     </div>
@@ -71,7 +71,7 @@ export function FooterLocale() {
   const { country, language, setCountry, setLanguage } = useLocale();
   return (
     <Dropdown
-      triggerClassName="h-12 w-full rounded-xl border border-white/45 px-4 font-semibold hover:border-mint hover:text-mint [&>svg:last-child]:ml-auto"
+      triggerClassName="h-12 w-full rounded-xl border border-white/45 px-4 font-semibold hover:border-coral hover:text-coral [&>svg:last-child]:ml-auto"
       panelClassName="bottom-full left-0 w-full pb-2"
       label={
         <>

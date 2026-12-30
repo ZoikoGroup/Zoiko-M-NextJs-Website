@@ -49,7 +49,7 @@ const steps = [
     card: (
       <>
         <p className="flex items-center gap-2.5 font-semibold">
-          <Plane aria-hidden className="size-4.5 text-teal" strokeWidth={1.8} />
+          <Plane aria-hidden className="size-4.5 text-coral-deep" strokeWidth={1.8} />
           Travel data
         </p>
         <MiniTable
@@ -72,7 +72,7 @@ const steps = [
       <>
         <p className="font-semibold">This month, example</p>
         <div className="mt-2.5 space-y-2 font-semibold text-white">
-          <p className="chart-bar flex justify-between rounded-lg bg-teal px-3 py-2">
+          <p className="chart-bar flex justify-between rounded-lg bg-coral px-3 text-navy py-2">
             Saved <span>{money(SAVED)}</span>
           </p>
           <p style={{ width: `${(PAID / SAVED) * 100}%` }} className="chart-bar flex justify-between rounded-lg bg-navy px-3 py-2 [--i:1]">
@@ -103,7 +103,7 @@ export default function HowItWorks() {
                     {card}
                   </div>
                 </div>
-                <p className="mt-6 font-semibold text-teal">Step {i + 1}</p>
+                <p className="mt-6 font-semibold text-coral-deep">Step {i + 1}</p>
                 <h3 className="mt-1 font-sans text-2xl font-semibold tracking-tight">{title}</h3>
                 <p className="mt-2 text-navy/80">{text}</p>
                 <div className="mt-3">

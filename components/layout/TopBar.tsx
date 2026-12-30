@@ -5,7 +5,7 @@ import Dropdown from "./Dropdown";
 import { TopBarLocale } from "./LocaleMenus";
 import MenuGroups from "./MenuGroups";
 
-const item = "h-11 text-[0.9rem] text-white hover:text-mint aria-expanded:text-mint";
+const item = "h-11 text-[0.9rem] text-white hover:text-coral aria-expanded:text-coral";
 
 export default function TopBar() {
   return (

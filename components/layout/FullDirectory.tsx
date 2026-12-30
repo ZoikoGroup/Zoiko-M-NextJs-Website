@@ -16,7 +16,7 @@ export default function FullDirectory() {
         aria-expanded={open}
         aria-controls="full-directory"
         onClick={() => setOpen(!open)}
-        className="group inline-flex items-center gap-3 py-2 font-heading font-bold transition-colors duration-200 hover:text-mint"
+        className="group inline-flex items-center gap-3 py-2 font-heading font-bold transition-colors duration-200 hover:text-coral"
       >
         <span className="underline underline-offset-4">{open ? "Hide the full directory" : "Show the full directory"}</span>
         <ChevronDown
@@ -31,7 +31,7 @@ export default function FullDirectory() {
               <Link
                 href={href}
                 prefetch={false}
-                className="inline-block py-2 text-white/85 transition-colors duration-200 hover:text-mint"
+                className="inline-block py-2 text-white/85 transition-colors duration-200 hover:text-coral"
               >
                 <span className="link-draw">{label}</span>
               </Link>

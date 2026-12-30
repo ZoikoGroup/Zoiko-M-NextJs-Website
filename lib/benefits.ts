@@ -32,7 +32,7 @@ export const benefitGroups: BenefitGroup[] = [
   {
     name: "Connect",
     summary: "Mobile, Travel data, Home internet",
-    color: "#5fe0c4",
+    color: "#f0445e",
     benefits: [
       {
         name: "Mobile connectivity",
@@ -78,7 +78,7 @@ export const benefitGroups: BenefitGroup[] = [
   {
     name: "Enjoy",
     summary: "Entertainment, Shopping, Device care",
-    color: "#ff9fb0",
+    color: "#c9adff",
     benefits: [
       {
         name: "Entertainment and media",

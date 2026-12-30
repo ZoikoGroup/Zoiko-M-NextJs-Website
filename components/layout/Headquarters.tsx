@@ -27,7 +27,7 @@ export default function Headquarters() {
             <path
               d={MAP_DOTS_PATH}
               className="map-dots"
-              stroke="#3d6584"
+              stroke="#56618c"
               strokeWidth="2.6"
               strokeLinecap="round"
               fill="none"
@@ -41,7 +41,7 @@ export default function Headquarters() {
                 <path
                   d={path}
                   mask={`url(#route-${city})`}
-                  stroke="var(--color-mint)"
+                  stroke="var(--color-coral)"
                   strokeWidth={active === city ? 1.8 : 0.9}
                   strokeOpacity={active === city ? 1 : 0.75}
                   strokeDasharray="3 2.6"
@@ -58,17 +58,17 @@ export default function Headquarters() {
             ))}
             {headquarters.map(({ city, x, y }, i) => (
               <g key={city} className="map-pin" style={{ "--delay": `${city === "London" ? 0.8 : 2 + i * 0.12}s` } as React.CSSProperties}>
-                <circle cx={x} cy={y} r="7" fill="var(--color-mint)" className="map-pulse" style={{ animationDelay: `${i * 0.5}s` }} />
+                <circle cx={x} cy={y} r="7" fill="var(--color-coral)" className="map-pulse" style={{ animationDelay: `${i * 0.5}s` }} />
                 <circle
                   cx={x}
                   cy={y}
                   r={active === city ? 10 : 7}
-                  fill="var(--color-mint)"
+                  fill="var(--color-coral)"
                   fillOpacity={active === city ? 0.5 : 0.3}
                   className="transition-all duration-300"
                 />
                 <circle cx={x} cy={y} r="3.8" fill="var(--color-navy)" />
-                <circle cx={x} cy={y} r="2.7" fill="var(--color-mint)" />
+                <circle cx={x} cy={y} r="2.7" fill="var(--color-coral)" />
               </g>
             ))}
           </svg>
@@ -83,7 +83,7 @@ export default function Headquarters() {
                   onPointerLeave={() => setActive(null)}
                   className="group flex h-full items-start gap-4 rounded-2xl bg-panel p-5 transition duration-400 ease-swift hover:-translate-y-1.5 hover:bg-tile hover:shadow-xl hover:shadow-black/20"
                 >
-                  <span className="grid size-10 shrink-0 place-items-center rounded-[10px] bg-tile text-mint transition-colors duration-300 group-hover:bg-mint group-hover:text-navy">
+                  <span className="grid size-10 shrink-0 place-items-center rounded-[10px] bg-tile text-coral transition-colors duration-300 group-hover:bg-coral group-hover:text-navy">
                     <MapPin aria-hidden className="size-5" strokeWidth={1.8} />
                   </span>
                   <div>

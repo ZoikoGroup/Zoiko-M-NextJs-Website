@@ -4,7 +4,7 @@ import { Check } from "lucide-react";
 export default function CheckItem({
   children,
   index = 0,
-  tickClassName = "text-teal",
+  tickClassName = "text-coral-deep",
 }: {
   children: React.ReactNode;
   index?: number;

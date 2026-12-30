@@ -23,7 +23,7 @@ const sections: Section[] = footerGroups.map(({ title, icon, planned, links }) =
   return { title, icon, planned, overview: menu?.overview, columns: menu?.columns ?? [{ items: links }] };
 });
 
-const linkClass = "flex items-center gap-2 py-2.5 pl-12 transition-colors duration-200 hover:text-mint";
+const linkClass = "flex items-center gap-2 py-2.5 pl-12 transition-colors duration-200 hover:text-coral";
 
 /** Slide-in menu for screens too narrow for the full navigation. */
 export default function MobileMenu() {
@@ -44,7 +44,7 @@ export default function MobileMenu() {
         type="button"
         aria-label="Open menu"
         onClick={() => dialog.current?.showModal()}
-        className="grid size-11 place-items-center rounded-full transition-colors duration-200 hover:bg-teal/10 hover:text-teal"
+        className="grid size-11 place-items-center rounded-full transition-colors duration-200 hover:bg-coral/10 hover:text-coral-deep"
       >
         <Menu aria-hidden className="size-6" />
       </button>
@@ -82,9 +82,9 @@ export default function MobileMenu() {
                       type="button"
                       aria-expanded={open}
                       onClick={() => setOpenGroup(open ? null : title)}
-                      className="flex w-full items-center gap-3 py-3.5 text-left font-heading text-lg font-semibold transition-colors duration-200 hover:text-mint"
+                      className="flex w-full items-center gap-3 py-3.5 text-left font-heading text-lg font-semibold transition-colors duration-200 hover:text-coral"
                     >
-                      <span className="grid size-9 place-items-center rounded-[10px] bg-tile text-mint">
+                      <span className="grid size-9 place-items-center rounded-[10px] bg-tile text-coral">
                         <Icon aria-hidden className="size-5" strokeWidth={1.8} />
                       </span>
                       {title}
@@ -97,7 +97,7 @@ export default function MobileMenu() {
                     <div className="collapse-y" data-open={open} inert={!open}>
                       <div>
                         {overview && (
-                          <Link href={overview.href} prefetch={false} className={`${linkClass} font-semibold text-mint`}>
+                          <Link href={overview.href} prefetch={false} className={`${linkClass} font-semibold text-coral`}>
                             {overview.label}
                           </Link>
                         )}
@@ -133,11 +133,11 @@ export default function MobileMenu() {
           <div className="mt-auto grid grid-cols-2 gap-3 pt-8">
             <Link
               href={signInLink.href}
-              className="grid h-13 place-items-center rounded-full border border-white/45 font-semibold transition-colors duration-200 hover:border-mint hover:text-mint"
+              className="grid h-13 place-items-center rounded-full border border-white/45 font-semibold transition-colors duration-200 hover:border-coral hover:text-coral"
             >
               {signInLink.label}
             </Link>
-            <ButtonLink href={joinLink.href} variant="mint" arrow={false} className="px-4">
+            <ButtonLink href={joinLink.href} variant="coralOnDark" arrow={false} className="px-4">
               {joinLink.label}
             </ButtonLink>
           </div>

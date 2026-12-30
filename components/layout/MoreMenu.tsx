@@ -41,7 +41,7 @@ export default function MoreMenu({ open }: { open: boolean }) {
                 ref={takeFocus}
                 type="button"
                 onClick={() => go(false)}
-                className="group/back flex h-10 items-center gap-2 rounded-full border border-navy/50 px-4 text-[0.95rem] font-semibold transition-colors duration-200 hover:border-teal hover:bg-teal hover:text-white focus-visible:rounded-full"
+                className="group/back flex h-10 items-center gap-2 rounded-full border border-navy/50 px-4 text-[0.95rem] font-semibold transition-colors duration-200 hover:border-navy hover:bg-navy hover:text-white focus-visible:rounded-full"
               >
                 <ArrowLeft aria-hidden className="size-4 transition-transform duration-300 ease-swift group-hover/back:-translate-x-1" />
                 More
@@ -52,7 +52,7 @@ export default function MoreMenu({ open }: { open: boolean }) {
         </div>
       ) : (
         <div key="more" className="mega-back">
-          <p className="flex min-h-13 items-center border-b border-navy/12 pb-3 font-heading text-xl font-bold text-teal">More</p>
+          <p className="flex min-h-13 items-center border-b border-navy/12 pb-3 font-heading text-xl font-bold text-coral-deep">More</p>
           <MegaColumns columns={moreColumns}>
             <div>
               <p className="mb-1.5 min-h-6 px-1.5 font-heading font-bold">{savingsMenu.label}</p>
@@ -66,7 +66,7 @@ export default function MoreMenu({ open }: { open: boolean }) {
                   <SavingsIcon aria-hidden className="size-5" strokeWidth={1.7} />
                 </span>
                 <span>
-                  <span className="flex items-center gap-2 text-[0.9375rem] leading-snug font-semibold transition-colors duration-200 group-hover/item:text-teal">
+                  <span className="flex items-center gap-2 text-[0.9375rem] leading-snug font-semibold transition-colors duration-200 group-hover/item:text-coral-deep">
                     {savingsMenu.overview.label}
                     <ArrowRight aria-hidden className="size-4 transition-transform duration-300 ease-swift group-hover/item:translate-x-1" />
                   </span>

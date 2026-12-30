@@ -1,5 +1,5 @@
 const tones = {
-  available: "border-teal/30 bg-[#e2f5ef] text-teal",
+  available: "border-navy/25 bg-[#e8eaf2] text-navy",
   proposed: "border-transparent bg-[#fdebcb] text-[#874a00]",
   proposedOnDark: "border-transparent bg-white/20 text-white",
   planned: "border-white/45 text-white",

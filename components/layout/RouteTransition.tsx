@@ -2,6 +2,7 @@
 
 import { usePathname, useRouter } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
+import LogoWave from "@/components/ui/LogoWave";
 
 type Phase = "idle" | "cover" | "reveal";
 
@@ -20,7 +21,7 @@ function pageTarget(event: MouseEvent) {
   return url.pathname + url.search + url.hash;
 }
 
-/** A teal wave covers the screen while the next page loads, then sweeps away. */
+/** A navy wave covers the screen while the next page loads, then sweeps away. */
 export default function RouteTransition() {
   const router = useRouter();
   const pathname = usePathname();
@@ -64,33 +65,17 @@ export default function RouteTransition() {
   }, [router]);
 
   return (
-    <div aria-hidden data-phase={phase} className="route-cover fixed inset-0 z-[90] grid place-items-center bg-teal text-teal">
+    <div aria-hidden data-phase={phase} className="route-cover fixed inset-0 z-[90] grid place-items-center bg-navy text-navy">
       <svg viewBox="0 0 1440 60" preserveAspectRatio="none" className="absolute inset-x-0 bottom-[calc(100%-1px)] h-[60px] w-full">
         <path d="M0 60V40C240 5 480 0 740 28S1230 58 1440 12V60Z" fill="currentColor" />
-        <path d="M0 40C240 5 480 0 740 28S1230 58 1440 12" fill="none" stroke="var(--color-mint)" strokeWidth="4" />
+        <path d="M0 40C240 5 480 0 740 28S1230 58 1440 12" fill="none" stroke="var(--color-coral)" strokeWidth="4" />
       </svg>
       <svg viewBox="0 0 1440 60" preserveAspectRatio="none" className="absolute inset-x-0 top-[calc(100%-1px)] h-[60px] w-full">
         <path d="M0 0H1440V20C1230 58 1000 60 740 32S240 2 0 40Z" fill="currentColor" />
       </svg>
-      <svg viewBox="0 0 110 110" className="w-28 font-heading text-[100px] font-medium">
-        <defs>
-          <clipPath id="route-m">
-            <text x="55" y="88" textAnchor="middle">
-              M
-            </text>
-          </clipPath>
-        </defs>
-        <text x="55" y="88" textAnchor="middle" fill="#fff" fillOpacity=".2">
-          M
-        </text>
-        <g clipPath="url(#route-m)">
-          <path
-            d={`M-10 48${"q40 -16 80 0t80 0".repeat(3)}V130H-10Z`}
-            fill="var(--color-mint)"
-            className="loader-drift"
-          />
-        </g>
-      </svg>
+      <div className="w-[min(60vw,19rem)]">
+        <LogoWave />
+      </div>
     </div>
   );
 }

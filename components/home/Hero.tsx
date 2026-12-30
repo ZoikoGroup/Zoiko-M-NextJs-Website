@@ -44,17 +44,17 @@ export default function Hero() {
           <div className="container-page pt-12 pb-2 md:pt-16 xl:pt-0 xl:pb-10">
             <h1 className="text-[clamp(1.9rem,9.6vw,4rem)] leading-[1.05] font-bold tracking-[-0.03em] xl:text-[clamp(3.5rem,4.45vw,4rem)]">
               <span className="enter block">One membership.</span>
-              <span className="enter block text-teal [--i:1.5]">Savings you can see.</span>
+              <span className="enter block text-coral-deep [--i:1.5]">Savings you can see.</span>
             </h1>
             <p className="enter mt-5 max-w-[36rem] text-lg leading-snug md:text-xl [--i:3]">
               Connect, travel, shop and more, all in one membership. Discover real value, every month.
             </p>
             <div className="enter mt-7 flex flex-wrap items-center gap-x-9 gap-y-4 [--i:4.5]">
-              <ButtonLink href="/compare-plans" variant="mint" className="h-14 px-8">
+              <ButtonLink href="/compare-plans" className="h-14 px-8">
                 See plans and prices
               </ButtonLink>
               <Link href="/all-benefits" className="group inline-flex items-center gap-3 font-semibold">
-                <span className="flex items-center gap-3 border-b-2 border-mint pt-2 pb-1.5 transition-colors duration-300 group-hover:border-teal">
+                <span className="flex items-center gap-3 border-b-2 border-coral pt-2 pb-1.5 transition-colors duration-300 group-hover:border-coral">
                   Explore benefits
                   <ArrowRight aria-hidden className="size-5 transition-transform duration-300 ease-swift group-hover:translate-x-1.5" />
                 </span>
@@ -63,7 +63,7 @@ export default function Hero() {
             <ul className="enter mt-8 flex w-fit max-w-full flex-col gap-4 rounded-3xl bg-white/90 px-6 py-4 shadow-lg shadow-navy/8 backdrop-blur-md sm:flex-row sm:gap-0 sm:rounded-full sm:px-0 sm:py-3.5 [--i:6]">
               {facts.map(({ icon: Icon, label, value, proposed }) => (
                 <li key={label} className="flex items-center gap-3 border-navy/25 sm:border-l sm:px-5 sm:first:border-0 sm:first:pl-6 sm:last:pr-7">
-                  <Icon aria-hidden className="size-6 shrink-0 text-teal" strokeWidth={1.7} />
+                  <Icon aria-hidden className="size-6 shrink-0 text-coral-deep" strokeWidth={1.7} />
                   <span className="leading-snug">
                     <span className="flex items-center gap-2 text-sm text-navy/75">
                       {label}
@@ -98,7 +98,7 @@ export default function Hero() {
               style={{ "--i": 7 + i * 0.6 } as React.CSSProperties}
               className="enter border-navy/30 xl:flex-auto xl:border-l xl:pl-5 xl:first:border-0 xl:first:pl-0 xl:last:flex-none"
             >
-              <Link href={href} prefetch={false} className="group inline-flex min-h-12 items-center gap-3 transition-colors duration-200 hover:text-teal">
+              <Link href={href} prefetch={false} className="group inline-flex min-h-12 items-center gap-3 transition-colors duration-200 hover:text-coral-deep">
                 <Icon
                   aria-hidden
                   strokeWidth={1.7}

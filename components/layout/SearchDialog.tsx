@@ -18,7 +18,7 @@ export default function SearchDialog() {
         type="button"
         aria-label="Search"
         onClick={() => dialog.current?.showModal()}
-        className="group grid size-11 place-items-center rounded-full text-navy transition-colors duration-200 hover:bg-teal/10 hover:text-teal focus-visible:rounded-full"
+        className="group grid size-11 place-items-center rounded-full text-navy transition-colors duration-200 hover:bg-coral/10 hover:text-coral-deep focus-visible:rounded-full"
       >
         <Search aria-hidden className="size-5.5 transition-transform duration-300 ease-swift group-hover:scale-110 group-hover:-rotate-12" />
       </button>
@@ -35,7 +35,7 @@ export default function SearchDialog() {
       >
         <div className="p-4 sm:p-5">
           <div className="flex items-center gap-3">
-            <Search aria-hidden className="ml-2 size-5 shrink-0 text-teal" />
+            <Search aria-hidden className="ml-2 size-5 shrink-0 text-coral-deep" />
             <input
               autoFocus
               type="text"
@@ -64,7 +64,7 @@ export default function SearchDialog() {
                   <Link
                     href={item.href}
                     prefetch={false}
-                    className="group flex items-center gap-2 rounded-xl px-3 py-3 transition-colors duration-200 hover:bg-teal/8 hover:text-teal"
+                    className="group flex items-center gap-2 rounded-xl px-3 py-3 transition-colors duration-200 hover:bg-coral/8 hover:text-coral-deep"
                   >
                     {item.label}
                     {item.planned && <PlannedBadge tone="light" />}

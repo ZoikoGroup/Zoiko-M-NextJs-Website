@@ -17,11 +17,11 @@ function CallToAction() {
       <svg aria-hidden viewBox="0 0 1440 44" preserveAspectRatio="none" className="block h-8 w-full md:h-11">
         <g className="wave-sway">
           {/* Drawn wider than the view so the sway never shows an edge. */}
-          <path d={`M-100 60V50L0 36${WAVE_EDGE}L1540 -6V60Z`} fill="var(--color-teal)" />
-          <path d={`M-100 50L0 36${WAVE_EDGE}L1540 -6`} fill="none" stroke="var(--color-mint)" strokeWidth="4" />
+          <path d={`M-100 60V50L0 36${WAVE_EDGE}L1540 -6V60Z`} fill="var(--color-coral)" />
+          <path d={`M-100 50L0 36${WAVE_EDGE}L1540 -6`} fill="none" stroke="var(--color-navy)" strokeWidth="4" />
         </g>
       </svg>
-      <div className="-mt-px bg-teal">
+      <div className="on-coral -mt-px bg-coral text-navy">
         <Reveal className="container-page flex flex-col items-start justify-between gap-8 pt-14 pb-14 md:flex-row md:items-center md:pt-20">
           <div>
             <h2 id="footer-cta-title" className="text-3xl font-extrabold tracking-tight md:text-4xl">
@@ -29,7 +29,7 @@ function CallToAction() {
             </h2>
             <p className="mt-3">Explore benefits, compare plans and discover your membership value.</p>
           </div>
-          <ButtonLink href={exploreLink.href} variant="mint" className="w-full sm:w-auto sm:min-w-76">
+          <ButtonLink href={exploreLink.href} variant="navy" className="w-full sm:w-auto sm:min-w-76">
             {exploreLink.label}
           </ButtonLink>
         </Reveal>
@@ -45,7 +45,7 @@ function Directory() {
         {footerGroups.map(({ title, icon: Icon, planned, links }, i) => (
           <Reveal key={title} delay={(i % 4) * 90} className="group/col">
             <h3 className="flex items-center gap-x-3 gap-y-2 text-lg max-sm:flex-col max-sm:items-start font-bold lg:text-xl">
-              <span className="grid size-10 place-items-center rounded-[10px] bg-tile text-mint transition duration-400 ease-swift group-hover/col:-rotate-6 group-hover/col:bg-mint group-hover/col:text-navy">
+              <span className="grid size-10 place-items-center rounded-[10px] bg-tile text-coral transition duration-400 ease-swift group-hover/col:-rotate-6 group-hover/col:bg-coral group-hover/col:text-navy">
                 <Icon aria-hidden className="size-5" strokeWidth={1.8} />
               </span>
               {title}
@@ -57,7 +57,7 @@ function Directory() {
                   <Link
                     href={item.href}
                     prefetch={false}
-                    className="inline-flex min-h-11 flex-wrap items-center gap-x-2 gap-y-1 py-1 text-[0.95rem] transition duration-300 ease-swift hover:translate-x-1 hover:text-mint"
+                    className="inline-flex min-h-11 flex-wrap items-center gap-x-2 gap-y-1 py-1 text-[0.95rem] transition duration-300 ease-swift hover:translate-x-1 hover:text-coral"
                   >
                     <span className="link-draw">{item.label}</span>
                     {item.planned && <PlannedBadge />}
@@ -89,7 +89,7 @@ export default function Footer() {
             <p className="mt-2 text-white/80">Your lifestyle membership</p>
             <a
               href={ZOIKO_GROUP_URL}
-              className="mt-3 inline-block underline underline-offset-4 transition-colors duration-200 hover:text-mint"
+              className="mt-3 inline-block underline underline-offset-4 transition-colors duration-200 hover:text-coral"
             >
               Part of Zoiko Group
             </a>
@@ -110,12 +110,12 @@ export default function Footer() {
               <Link
                 href={href}
                 prefetch={false}
-                className="group inline-flex min-h-11 items-center gap-3 text-[0.95rem] transition-colors duration-200 hover:text-mint"
+                className="group inline-flex min-h-11 items-center gap-3 text-[0.95rem] transition-colors duration-200 hover:text-coral"
               >
                 <Icon
                   aria-hidden
                   strokeWidth={1.8}
-                  className="size-4.5 shrink-0 text-mint transition-transform duration-300 ease-swift group-hover:scale-120"
+                  className="size-4.5 shrink-0 text-coral transition-transform duration-300 ease-swift group-hover:scale-120"
                 />
                 <span className="link-draw">{label}</span>
               </Link>

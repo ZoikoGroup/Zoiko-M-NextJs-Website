@@ -52,8 +52,8 @@ export default function Plans() {
         <div className="mt-12 grid gap-6 md:grid-cols-2 xl:grid-cols-3">
           {plans.map(({ name, href, audience, price, period, features, excluded, terms, dark }, p) => (
             <Reveal key={name} delay={p * 120}>
-              <article className="group flex h-full flex-col overflow-hidden rounded-[1.75rem] ring-1 ring-navy/20 transition duration-500 ease-swift hover:-translate-y-2 hover:shadow-2xl hover:shadow-teal/20 hover:ring-teal">
-                <div className={`px-6.5 pt-7 pb-6 ${dark ? "bg-teal text-white" : "bg-[#dff5ee]"}`}>
+              <article className="group flex h-full flex-col overflow-hidden rounded-[1.75rem] ring-1 ring-navy/20 transition duration-500 ease-swift hover:-translate-y-2 hover:shadow-2xl hover:shadow-navy/20 hover:ring-coral">
+                <div className={`px-6.5 pt-7 pb-6 ${dark ? "bg-navy text-white" : "bg-blush"}`}>
                   <h3 className="font-sans text-2xl font-semibold tracking-tight">{name}</h3>
                   <p className="mt-1">{audience}</p>
                   <p className="mt-4 flex items-baseline gap-3">
@@ -93,7 +93,7 @@ export default function Plans() {
               <ul className="mt-5 space-y-4.5">
                 {beforeYouPay.map(({ icon: Icon, text }) => (
                   <li key={text} className="group flex items-center gap-3.5 leading-relaxed">
-                    <span className="grid size-10 shrink-0 place-items-center rounded-[10px] bg-white text-teal transition duration-300 ease-swift group-hover:scale-108 group-hover:bg-teal group-hover:text-mint">
+                    <span className="grid size-10 shrink-0 place-items-center rounded-[10px] bg-white text-coral-deep transition duration-300 ease-swift group-hover:scale-108 group-hover:bg-coral group-hover:text-navy">
                       <Icon aria-hidden className="size-5" strokeWidth={1.7} />
                     </span>
                     {text}

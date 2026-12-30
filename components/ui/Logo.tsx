@@ -1,16 +1,16 @@
+import Image from "next/image";
+import logo from "@/public/brand/zoiko-m-logo.png";
+import logoWhite from "@/public/brand/zoiko-m-logo-white.png";
+
+/** Decorative image: every place that uses it already names the link or menu. `dark` is for navy backgrounds. */
 export default function Logo({ tone = "light" }: { tone?: "light" | "dark" }) {
-  const onLight = tone === "light";
   return (
-    <span className="group/logo inline-flex font-heading text-[2.1rem] leading-none font-medium tracking-tight">
-      <span className={onLight ? "text-navy" : "text-white"}>Zoiko&nbsp;</span>
-      <span
-        className={`inline-block transition-transform duration-500 ease-swift group-hover/logo:-translate-y-1 ${
-          onLight ? "text-teal-bright" : "text-mint"
-        }`}
-      >
-        M
-      </span>
-      <sup className={`mt-1 text-xs leading-none font-semibold ${onLight ? "text-navy" : "text-white"}`}>™</sup>
-    </span>
+    <Image
+      src={tone === "light" ? logo : logoWhite}
+      alt=""
+      sizes="200px"
+      loading="eager"
+      className="h-7 w-auto transition-transform duration-500 ease-swift hover:scale-105 sm:h-8 xl:max-[1440px]:h-7"
+    />
   );
 }

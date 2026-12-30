@@ -83,7 +83,7 @@ export default function MegaNav() {
                   const mouse = (event.nativeEvent as PointerEvent).pointerType === "mouse";
                   change(open && !mouse ? null : label);
                 }}
-                className="group/trigger relative inline-flex h-20 items-center gap-1.5 text-[0.9rem] font-semibold whitespace-nowrap transition-colors duration-200 after:absolute after:inset-x-0 after:bottom-0 after:z-10 after:h-1 after:scale-x-0 after:rounded-t-full after:bg-teal after:transition-transform after:duration-400 after:ease-swift hover:text-teal aria-expanded:text-teal aria-expanded:after:scale-x-100 min-[1400px]:text-base"
+                className="group/trigger relative inline-flex h-20 items-center gap-1.5 text-[0.9rem] font-semibold whitespace-nowrap transition-colors duration-200 after:absolute after:inset-x-0 after:bottom-0 after:z-10 after:h-1 after:scale-x-0 after:rounded-t-full after:bg-coral after:transition-transform after:duration-400 after:ease-swift hover:text-coral-deep aria-expanded:text-coral-deep aria-expanded:after:scale-x-100 min-[1400px]:text-base"
               >
                 {label}
                 <ChevronDown

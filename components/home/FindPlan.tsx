@@ -16,7 +16,7 @@ export default function FindPlan() {
             Find the plan that fits
           </h2>
           <p className="mt-4 text-lg text-white/90">Compare prices, benefits and limits side by side.</p>
-          <ButtonLink href="/compare-plans" variant="mint" arrow={false} className="mt-7">
+          <ButtonLink href="/compare-plans" variant="coralOnDark" arrow={false} className="mt-7">
             See plans and prices
           </ButtonLink>
           <p className="mt-5 text-sm leading-7 text-white/80">
@@ -41,7 +41,7 @@ export default function FindPlan() {
               ))}
             </div>
           </div>
-          <div aria-hidden className="mint-bar mt-4 ml-[29%] h-20 rounded-l-[1.25rem] bg-mint" />
+          <div aria-hidden className="coral-bar mt-4 ml-[29%] h-20 rounded-l-[1.25rem] bg-coral" />
         </Reveal>
       </div>
     </section>

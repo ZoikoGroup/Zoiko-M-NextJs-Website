@@ -4,13 +4,16 @@
   --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
   --font-heading: var(--font-figtree), ui-sans-serif, system-ui, sans-serif;
 
-  --color-navy: #081d33;
-  --color-navy-light: #0c2742;
-  --color-panel: #123451;
-  --color-tile: #11415a;
-  --color-teal: #006b65;
-  --color-teal-bright: #0f9b8e;
-  --color-mint: #5fe0c4;
+  --color-navy: #171d35;
+  --color-navy-light: #1c2340;
+  --color-panel: #262e50;
+  --color-tile: #303961;
+  /* Brand coral. Small coral text on light backgrounds needs coral-deep to be readable. */
+  --color-coral: #f0445e;
+  --color-coral-deep: #c42342;
+  --color-coral-soft: #f9a8b4;
+  --color-blush: #fdecef;
+  --color-blush-deep: #fbdce1;
   --color-mist: #f6f8fd;
 
   --ease-swift: cubic-bezier(0.16, 1, 0.3, 1);
@@ -45,12 +48,16 @@
     cursor: pointer;
   }
   :focus-visible {
-    outline: 2px solid var(--color-teal-bright);
+    outline: 2px solid var(--color-coral-deep);
     outline-offset: 3px;
     border-radius: 4px;
   }
   .on-dark :focus-visible {
-    outline-color: var(--color-mint);
+    outline-color: var(--color-coral);
+  }
+  .on-dark .on-coral :focus-visible,
+  .on-coral :focus-visible {
+    outline-color: var(--color-navy);
   }
 }
 
@@ -218,7 +225,7 @@
     clip-path: inset(0);
   }
   .hatch {
-    background: repeating-linear-gradient(135deg, #526272 0 3px, #8b98a5 3px 6px);
+    background: repeating-linear-gradient(135deg, #5b6280 0 3px, #9197ad 3px 6px);
   }
   .line-draw {
     transform-origin: left;
@@ -295,12 +302,12 @@
   .gallery:hover .gallery-track {
     animation-play-state: paused;
   }
-  .mint-bar {
+  .coral-bar {
     transform-origin: right;
     scale: 0 1;
     transition: scale 1.2s var(--ease-swift) 0.2s;
   }
-  [data-shown] .mint-bar {
+  [data-shown] .coral-bar {
     scale: 1 1;
   }
 
@@ -309,7 +316,7 @@
     position: fixed;
     inset: 0;
     z-index: -1;
-    background: rgb(8 29 51 / 0.48);
+    background: rgb(23 29 53 / 0.48);
     opacity: 0;
     pointer-events: none;
     transition: opacity 0.35s;
@@ -330,7 +337,7 @@
   .mega-sheet {
     border-radius: 0 0 1.75rem 1.75rem;
     background: #fff;
-    box-shadow: 0 24px 48px -12px rgb(8 29 51 / 0.35);
+    box-shadow: 0 24px 48px -12px rgb(23 29 53 / 0.35);
     visibility: hidden;
     clip-path: inset(0 0 100% 0);
     transition:
@@ -386,10 +393,6 @@
   /* ---------- Intro loader ---------- */
   .site-loader {
     animation: loader-hide 0s linear 2.85s forwards;
-  }
-  .loader-letter {
-    animation: loader-letter 0.7s var(--ease-swift) both;
-    animation-delay: calc(var(--i) * 45ms);
   }
   .loader-fill {
     animation: loader-fill 1.35s cubic-bezier(0.5, 0, 0.2, 1) 0.25s both;
@@ -538,12 +541,6 @@
 @keyframes loader-hide {
   to {
     visibility: hidden;
-  }
-}
-@keyframes loader-letter {
-  from {
-    opacity: 0;
-    transform: translateY(40px);
   }
 }
 @keyframes loader-fill {

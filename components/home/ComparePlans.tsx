@@ -16,7 +16,7 @@ function Included({ yes }: { yes: boolean }) {
   const Icon = yes ? Check : Minus;
   return (
     <td className="px-3 py-3.5">
-      <Icon aria-hidden className={`mx-auto size-5 ${yes ? "text-teal" : "text-navy/50"}`} />
+      <Icon aria-hidden className={`mx-auto size-5 ${yes ? "text-coral-deep" : "text-navy/50"}`} />
       <span className="sr-only">{yes ? "Included" : "Not included"}</span>
     </td>
   );
@@ -32,7 +32,7 @@ export default function ComparePlans() {
         aria-expanded={open}
         aria-controls="compare-table"
         onClick={() => setOpen(!open)}
-        className="flex items-center gap-2.5 py-1.5 font-semibold text-teal"
+        className="flex items-center gap-2.5 py-1.5 font-semibold text-coral-deep"
       >
         <span className="link-redraw">Compare every benefit and limit</span>
         <ChevronDown aria-hidden className={`size-5 transition-transform duration-400 ease-swift ${open ? "-rotate-180" : ""}`} />
@@ -55,7 +55,7 @@ export default function ComparePlans() {
             </thead>
             <tbody>
               {rows.map(({ feature, essential }) => (
-                <tr key={feature} className="border-b border-navy/12 transition-colors duration-200 hover:bg-teal/5">
+                <tr key={feature} className="border-b border-navy/12 transition-colors duration-200 hover:bg-coral/5">
                   <th scope="row" className="py-3.5 font-normal">
                     {feature}
                   </th>
