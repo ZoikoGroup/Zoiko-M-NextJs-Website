@@ -1,27 +1,13 @@
 "use client";
 
-import { ChevronDown, Menu, X, type LucideIcon } from "lucide-react";
+import { ChevronDown, Menu, X } from "lucide-react";
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import ButtonLink from "@/components/ui/ButtonLink";
 import Logo from "@/components/ui/Logo";
 import PlannedBadge from "@/components/ui/PlannedBadge";
-import { megaMenus, savingsMenu, type MegaColumn } from "@/lib/megaMenu";
-import { footerGroups, joinLink, signInLink, type NavLink } from "@/lib/navigation";
-
-type Section = {
-  title: string;
-  icon: LucideIcon;
-  planned?: boolean;
-  overview?: NavLink;
-  columns: { title?: string; items: Pick<MegaColumn["items"][number], "label" | "href" | "planned">[] }[];
-};
-
-/** Same order as the footer, using the richer header menu wherever there is one. */
-const sections: Section[] = footerGroups.map(({ title, icon, planned, links }) => {
-  const menu = [...megaMenus, savingsMenu].find(({ label }) => label === title);
-  return { title, icon, planned, overview: menu?.overview, columns: menu?.columns ?? [{ items: links }] };
-});
+import { menuSections } from "@/lib/megaMenu";
+import { joinLink, signInLink } from "@/lib/navigation";
 
 const linkClass = "flex items-center gap-2 py-2.5 pl-12 transition-colors duration-200 hover:text-coral";
 
@@ -74,7 +60,7 @@ export default function MobileMenu() {
 
           <nav aria-label="Mobile">
             <ul className="divide-y divide-white/12">
-              {sections.map(({ title, icon: Icon, planned, overview, columns }) => {
+              {menuSections.map(({ label: title, icon: Icon, overview, groups }) => {
                 const open = openGroup === title;
                 return (
                   <li key={title}>
@@ -88,7 +74,6 @@ export default function MobileMenu() {
                         <Icon aria-hidden className="size-5" strokeWidth={1.8} />
                       </span>
                       {title}
-                      {planned && <PlannedBadge />}
                       <ChevronDown
                         aria-hidden
                         className={`ml-auto size-5 transition-transform duration-300 ease-swift ${open ? "-rotate-180" : ""}`}
@@ -96,27 +81,19 @@ export default function MobileMenu() {
                     </button>
                     <div className="collapse-y" data-open={open} inert={!open}>
                       <div>
-                        {overview && (
-                          <Link href={overview.href} prefetch={false} className={`${linkClass} font-semibold text-coral`}>
-                            {overview.label}
-                          </Link>
-                        )}
-                        {columns.map((column, c) => (
-                          <div key={column.title ?? c} className="last:pb-4">
-                            {column.title && (
-                              <p className="pt-3 pb-1 pl-12 text-sm font-semibold text-white/70">{column.title}</p>
-                            )}
+                        <Link href={overview.href} prefetch={false} className={`${linkClass} font-semibold text-coral`}>
+                          {overview.label}
+                        </Link>
+                        {groups.map((group, g) => (
+                          <div key={group.title || g} className="last:pb-4">
+                            {group.title && <p className="pt-3 pb-1 pl-12 text-sm font-semibold text-white/70">{group.title}</p>}
                             <ul>
-                              {column.items.map((item) => (
+                              {group.links.map((item) => (
                                 <li key={item.label}>
-                                  {item.href ? (
-                                    <Link href={item.href} prefetch={false} className={`${linkClass} text-white/90`}>
-                                      {item.label}
-                                      {item.planned && <PlannedBadge />}
-                                    </Link>
-                                  ) : (
-                                    <span className="block py-2.5 pl-12 text-white/60">{item.label} (not available yet)</span>
-                                  )}
+                                  <Link href={item.href} prefetch={false} className={`${linkClass} text-white/90`}>
+                                    {item.label}
+                                    {item.planned && <PlannedBadge />}
+                                  </Link>
                                 </li>
                               ))}
                             </ul>

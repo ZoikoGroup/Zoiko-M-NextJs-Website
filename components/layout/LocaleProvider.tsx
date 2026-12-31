@@ -2,9 +2,8 @@
 
 import { createContext, useContext, useEffect, useState } from "react";
 
-/** Countries are the headquarters countries and English is the only language until more are confirmed. */
-export const countries = ["United States", "United Kingdom", "India", "South Africa"];
-export const languages = ["English"];
+export const countries = ["United States", "United Kingdom", "India", "South Africa", "Other markets"];
+export const languages = ["English (US)", "English (UK)"];
 
 const STORAGE_KEY = "zoiko-m-country";
 

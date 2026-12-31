@@ -6,6 +6,7 @@ const variants = {
   /* The next two are for dark and coral backgrounds. */
   coralOnDark: "bg-coral text-navy [--btn-fill:#fff] hover:shadow-lg hover:shadow-black/25",
   navy: "bg-navy text-white [--btn-fill:#fff] hover:text-navy hover:shadow-lg hover:shadow-navy/25",
+  navyOnLight: "bg-navy text-white [--btn-fill:var(--color-coral)] hover:text-navy hover:shadow-lg hover:shadow-navy/25",
   outlineDark: "border border-white/70 text-white [--btn-fill:var(--color-coral)] hover:border-coral hover:text-navy",
   outline: "border border-navy/60 text-navy [--btn-fill:var(--color-navy)] hover:text-white",
 };

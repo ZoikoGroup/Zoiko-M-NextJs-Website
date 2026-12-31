@@ -39,33 +39,6 @@ export function CountryOptions() {
   );
 }
 
-/** Country and language menus in the top bar. */
-export function TopBarLocale({ triggerClassName }: { triggerClassName: string }) {
-  const { country, language, setLanguage } = useLocale();
-  return (
-    <>
-      <Dropdown
-        hover
-        triggerClassName={triggerClassName}
-        panelClassName="top-full right-0 pt-1"
-        label={
-          <>
-            <Globe aria-hidden className="size-4.5" strokeWidth={1.7} />
-            {country}
-          </>
-        }
-      >
-        <CountryOptions />
-      </Dropdown>
-      <Dropdown hover triggerClassName={triggerClassName} panelClassName="top-full right-0 pt-1" label={language}>
-        <div className={`${card} min-w-44`}>
-          <Options title="Language" options={languages} value={language} onSelect={setLanguage} />
-        </div>
-      </Dropdown>
-    </>
-  );
-}
-
 /** Combined "United States / English" selector in the footer; opens upwards. */
 export function FooterLocale() {
   const { country, language, setCountry, setLanguage } = useLocale();
@@ -76,7 +49,7 @@ export function FooterLocale() {
       label={
         <>
           <Globe aria-hidden className="mr-1 size-5" strokeWidth={1.7} />
-          {country} / {language}
+          {country} / {language.split(" (")[0]}
         </>
       }
     >

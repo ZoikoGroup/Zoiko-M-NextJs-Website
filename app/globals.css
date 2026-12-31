@@ -328,14 +328,10 @@
   .mega-panel {
     position: absolute;
     top: 100%;
-    left: 50%;
-    width: 100%;
-    max-width: 90rem;
-    height: min(29rem, calc(100dvh - 7.75rem));
-    translate: -50% 0;
+    inset-inline: 0;
+    border-radius: 0 0 1.75rem 1.75rem;
   }
   .mega-sheet {
-    border-radius: 0 0 1.75rem 1.75rem;
     background: #fff;
     box-shadow: 0 24px 48px -12px rgb(23 29 53 / 0.35);
     visibility: hidden;
@@ -346,17 +342,26 @@
   }
   .mega-sheet[data-open="true"] {
     visibility: visible;
-    clip-path: inset(0 -5rem -6rem -5rem);
-    transition-delay: 0s;
+    clip-path: inset(0 0 -6rem 0);
+    transition:
+      clip-path 0.45s var(--ease-swift),
+      height 0.4s var(--ease-swift);
   }
   .mega-panel {
+    max-height: calc(100dvh - 4.5rem);
     overflow-y: auto;
-    border-radius: 0 0 1.75rem 1.75rem;
+    overscroll-behavior: contain;
     visibility: hidden;
     opacity: 0;
     transition:
       opacity 0.15s,
       visibility 0s 0.15s;
+  }
+  /* Header height while the top bar is showing. */
+  @media (min-width: 48rem) {
+    .mega-panel {
+      max-height: calc(100dvh - 7.75rem);
+    }
   }
   .mega-panel[data-open="true"] {
     visibility: visible;
@@ -381,13 +386,6 @@
       opacity 0.4s,
       translate 0.55s var(--ease-swift);
     transition-delay: calc(90ms + var(--i, 0) * 35ms);
-  }
-  .mega-forward {
-    animation: slide-in 0.4s var(--ease-swift) both;
-  }
-  .mega-back {
-    --from: -28px;
-    animation: slide-in 0.4s var(--ease-swift) both;
   }
 
   /* ---------- Intro loader ---------- */

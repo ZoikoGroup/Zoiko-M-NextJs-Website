@@ -13,7 +13,7 @@ export default function ChangeCountry() {
     <div className="mt-5 flex flex-wrap items-center gap-x-5 gap-y-1">
       <p role="status">
         Showing benefits for the United States.
-        {!known && ` Benefits for ${country} are not confirmed yet.`}
+        {!known && ` Benefits for ${country === "Other markets" ? "other markets" : country} are not confirmed yet.`}
       </p>
       <Dropdown
         chevron={false}
