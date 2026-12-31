@@ -6,12 +6,17 @@ import Reveal from "@/components/ui/Reveal";
 import TextLink from "@/components/ui/TextLink";
 import { money, PLUS_FEE } from "@/lib/pricing";
 
-/** The first answer is approved copy. The rest are drafts built from facts stated elsewhere on this page. */
+/** The first two answers are approved copy. The rest are drafts built from facts stated elsewhere on this page. */
 const questions = [
   {
     question: "What is Zoiko M?",
     answer:
       "Zoiko M is a membership from Zoiko Group. It gives members benefits on everyday services and shows each month what they paid and saved. Benefits depend on your country and plan.",
+  },
+  {
+    question: "What benefits does Zoiko M. plan to offer?",
+    answer:
+      "Zoiko M. plans to offer benefits on groceries, gas, rides, mobile plans and home internet. Participating businesses and available benefits will vary by location and membership plan.",
   },
   {
     question: "Is Zoiko M a phone company?",
