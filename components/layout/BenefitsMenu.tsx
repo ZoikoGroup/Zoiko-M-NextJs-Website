@@ -65,21 +65,14 @@ export default function BenefitsMenu() {
                 {label}
               </Link>
               <ul className="pt-1.5">
-                {items.map(({ label: name, href: to, brands }, i) => (
+                {items.map(({ label: name, href: to }, i) => (
                   <li key={to} className="mega-item" style={{ "--i": g + i * 0.6 } as React.CSSProperties}>
                     <Link
                       href={to}
                       prefetch={false}
-                      className={`group/item flex items-center justify-between gap-1 text-[0.8125rem] leading-tight min-[1400px]:text-[0.84rem] ${
-                        brands ? "min-h-10 py-1" : "min-h-8.5 py-1.5"
-                      }`}
+                      className="group/item flex items-center justify-between gap-1 text-[0.8125rem] leading-tight min-[1400px]:text-[0.84rem] min-h-9 py-1.5"
                     >
-                      <span>
-                        <span className={`transition-colors duration-200 group-hover/item:text-coral-deep ${brands ? "font-semibold" : ""}`}>
-                          {name}
-                        </span>
-                        {brands && <span className="mt-0.5 block text-xs leading-tight text-coral-deep">{brands}</span>}
-                      </span>
+                      <span className="transition-colors duration-200 group-hover/item:text-coral-deep">{name}</span>
                       <ChevronRight
                         aria-hidden
                         className="size-3.5 shrink-0 text-navy/50 transition duration-300 ease-swift group-hover/item:translate-x-1 group-hover/item:text-coral-deep"
