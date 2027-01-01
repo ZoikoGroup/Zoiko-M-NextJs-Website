@@ -39,17 +39,17 @@ export function CountryOptions() {
   );
 }
 
-/** Combined "United States / English" selector in the footer; opens upwards. */
+/** Combined "United States / English (US)" selector in the footer; opens upwards. */
 export function FooterLocale() {
   const { country, language, setCountry, setLanguage } = useLocale();
   return (
     <Dropdown
-      triggerClassName="h-12 w-full rounded-xl border border-white/45 px-4 font-semibold hover:border-coral hover:text-coral [&>svg:last-child]:ml-auto"
+      triggerClassName="h-11 w-full rounded-md border border-white/25 bg-footer-control px-3.5 text-sm font-medium hover:border-coral-soft hover:text-coral-soft [&>svg:last-child]:ml-auto"
       panelClassName="bottom-full left-0 w-full pb-2"
       label={
         <>
           <Globe aria-hidden className="mr-1 size-5" strokeWidth={1.7} />
-          {country} / {language.split(" (")[0]}
+          {country} / {language}
         </>
       }
     >

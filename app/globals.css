@@ -15,6 +15,14 @@
   --color-blush: #fdecef;
   --color-blush-deep: #fbdce1;
   --color-mist: #f6f8fd;
+  /* Footer */
+  --color-footer: #081d33;
+  --color-footer-map: #0c2742;
+  --color-footer-card: #123451;
+  --color-footer-pin: #11415a;
+  --color-footer-icon: #392f4a;
+  --color-footer-control: #262f4c;
+  --color-footer-red: #b91e3d;
 
   --ease-swift: cubic-bezier(0.16, 1, 0.3, 1);
   --ease-curtain: cubic-bezier(0.76, 0, 0.24, 1);

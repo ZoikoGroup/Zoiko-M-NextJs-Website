@@ -25,7 +25,8 @@ lib/
   megaMenu.ts           full-width header menus
   benefits.ts           the twelve benefits and their groups
   pricing.ts            plan prices
-  navigation.ts         top bar and footer links
+  footer.ts             footer columns and legal links
+  navigation.ts         links shared across the site
   allLinks.ts           every page, for search and placeholders
 public/
   dropdown/             header menu photos

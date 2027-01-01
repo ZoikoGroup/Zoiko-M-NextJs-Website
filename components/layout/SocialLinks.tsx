@@ -44,24 +44,30 @@ const profiles = [
   },
 ];
 
+const footerOrder = ["Facebook", "Instagram", "LinkedIn", "YouTube", "X", "TikTok", "Threads"];
+const footerProfiles = footerOrder.map((name) => profiles.find((profile) => profile.name === name)!);
+
 export default function SocialLinks() {
   return (
-    <ul className="flex flex-wrap gap-2.5">
-      {profiles.map(({ name, href, icon }) => (
+    <ul className="flex flex-wrap gap-x-1 gap-y-3">
+      {footerProfiles.map(({ name, href, icon }) => (
         <li key={name}>
           <a
             href={href}
             aria-label={`Zoiko M on ${name}`}
-            className="group grid size-11 place-items-center rounded-xl bg-tile transition duration-300 ease-swift hover:-translate-y-1 hover:bg-coral hover:text-navy hover:shadow-lg hover:shadow-coral/20"
+            className="group flex w-16 flex-col items-center gap-1.5 text-[0.6875rem] text-white/90"
           >
-            <svg
-              aria-hidden
-              viewBox="0 0 24 24"
-              fill="currentColor"
-              className="size-5.5 transition-transform duration-300 ease-swift group-hover:scale-110"
-            >
-              <path d={icon} />
-            </svg>
+            <span className="grid size-10 place-items-center rounded-lg bg-footer-control text-white transition duration-300 ease-swift group-hover:-translate-y-1 group-hover:bg-coral group-hover:text-navy group-hover:shadow-lg group-hover:shadow-coral/20">
+              <svg
+                aria-hidden
+                viewBox="0 0 24 24"
+                fill="currentColor"
+                className="size-5 transition-transform duration-300 ease-swift group-hover:scale-110"
+              >
+                <path d={icon} />
+              </svg>
+            </span>
+            {name}
           </a>
         </li>
       ))}

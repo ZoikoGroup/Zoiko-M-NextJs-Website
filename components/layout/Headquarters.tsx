@@ -11,7 +11,7 @@ export default function Headquarters() {
   const [active, setActive] = useState<string | null>(null);
 
   return (
-    <section aria-labelledby="headquarters-title" className="bg-navy-light py-14 md:py-16">
+    <section aria-labelledby="headquarters-title" className="bg-footer-map py-14 md:py-16">
       <div className="container-page">
         <h2 id="headquarters-title" className="text-3xl font-extrabold tracking-tight">
           Zoiko Group headquarters
@@ -27,7 +27,7 @@ export default function Headquarters() {
             <path
               d={MAP_DOTS_PATH}
               className="map-dots"
-              stroke="#56618c"
+              stroke="#3f6489"
               strokeWidth="2.6"
               strokeLinecap="round"
               fill="none"
@@ -41,7 +41,7 @@ export default function Headquarters() {
                 <path
                   d={path}
                   mask={`url(#route-${city})`}
-                  stroke="var(--color-coral)"
+                  stroke="var(--color-coral-soft)"
                   strokeWidth={active === city ? 1.8 : 0.9}
                   strokeOpacity={active === city ? 1 : 0.75}
                   strokeDasharray="3 2.6"
@@ -58,17 +58,17 @@ export default function Headquarters() {
             ))}
             {headquarters.map(({ city, x, y }, i) => (
               <g key={city} className="map-pin" style={{ "--delay": `${city === "London" ? 0.8 : 2 + i * 0.12}s` } as React.CSSProperties}>
-                <circle cx={x} cy={y} r="7" fill="var(--color-coral)" className="map-pulse" style={{ animationDelay: `${i * 0.5}s` }} />
+                <circle cx={x} cy={y} r="7" fill="var(--color-coral-soft)" className="map-pulse" style={{ animationDelay: `${i * 0.5}s` }} />
                 <circle
                   cx={x}
                   cy={y}
                   r={active === city ? 10 : 7}
-                  fill="var(--color-coral)"
+                  fill="var(--color-coral-soft)"
                   fillOpacity={active === city ? 0.5 : 0.3}
                   className="transition-all duration-300"
                 />
-                <circle cx={x} cy={y} r="3.8" fill="var(--color-navy)" />
-                <circle cx={x} cy={y} r="2.7" fill="var(--color-coral)" />
+                <circle cx={x} cy={y} r="3.8" fill="var(--color-footer)" />
+                <circle cx={x} cy={y} r="2.7" fill="var(--color-coral-soft)" />
               </g>
             ))}
           </svg>
@@ -81,13 +81,13 @@ export default function Headquarters() {
                 <div
                   onPointerEnter={() => setActive(city)}
                   onPointerLeave={() => setActive(null)}
-                  className="group flex h-full items-start gap-4 rounded-2xl bg-panel p-5 transition duration-400 ease-swift hover:-translate-y-1.5 hover:bg-tile hover:shadow-xl hover:shadow-black/20"
+                  className="group flex h-full items-start gap-4 rounded-2xl bg-footer-card p-5 transition duration-400 ease-swift hover:-translate-y-1.5 hover:bg-footer-pin hover:shadow-xl hover:shadow-black/20"
                 >
-                  <span className="grid size-10 shrink-0 place-items-center rounded-[10px] bg-tile text-coral transition-colors duration-300 group-hover:bg-coral group-hover:text-navy">
+                  <span className="grid size-10 shrink-0 place-items-center rounded-[10px] bg-footer-pin text-coral-soft transition-colors duration-300 group-hover:bg-coral group-hover:text-navy">
                     <MapPin aria-hidden className="size-5" strokeWidth={1.8} />
                   </span>
                   <div>
-                    <p className="text-sm text-white/80">{role}</p>
+                    <p className="text-sm text-coral-soft">{role}</p>
                     <p className="mt-0.5 font-heading text-2xl font-bold tracking-tight">{city}</p>
                     <p className="mt-0.5 text-[0.95rem] text-white/90">{place}</p>
                   </div>
